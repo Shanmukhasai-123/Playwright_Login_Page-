@@ -34,4 +34,8 @@ test('test', async ({ page }) => {
     window.scrollBy(0, 500);
   }); 
   await page.getByRole('button', { name: 'Add' }).click();
+  await page.waitForTimeout(2000);
+  await page.getByRole('textbox', { name: 'Row 2' }).fill('Burger');
+  // await page.getByRole('button', { name: 'Save' }).click();
+
 });
